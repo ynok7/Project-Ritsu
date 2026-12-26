@@ -17,8 +17,6 @@ This project does not support vibecoding, nor does it use it. AI tools should be
 
 Every piece of code written in this project, even the AI-assisted parts, was reviewed and approved by a real human. I myself strongly encourage the practice of reviewing AI-generated code yourself.
 
-The owner of this project believes AI should be used mindfully to keep your brain from rotting.
+The owner of this project believes AI should be used mindfully to keep your brain from rotting. Even if a robot ends up replacing you in the near future, disagree using your own brain.
 
-Even if a robot ends up replacing you in the near future, disagree using your own brain.
-
-Just remember: the _"dark side"_ is _**quicker**_, _**easier**_ and _**more seductive,**_ not more powerful.
+Just remember: the _"dark side"_ is _**quicker**_, _**easier**_, and _**more seductive,**_ not more powerful.
