@@ -10,3 +10,7 @@ The app is named after 田井中 律 (Ritsu Tainaka), the drummer of Ho-kago Tea
 
 
 > The kanji 律 (ritsu) from her name literally means "rhythm".
+
+# AI Disclosure
+
+This project does not support vibecoding. AI tools should be used for efficiency and speeding up a development process rather than making anything on their own.
