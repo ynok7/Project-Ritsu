@@ -1,5 +1,7 @@
 # Start of Project
 
+# Design (Figma)
+
 # Trivia
 
 The app is named after 田井中 律 (Ritsu Tainaka), the drummer of Ho-kago Tea Time from the girls band anime けいおん! (K-On!), which herself gives rhythm for the band, as well as the app gives you rhythm for your daily routine.
